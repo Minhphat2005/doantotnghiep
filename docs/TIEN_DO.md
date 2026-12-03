@@ -15,20 +15,18 @@ Tài liệu này là nơi ghi lại tiến độ, kết quả, vấn đề phát
 
 ## 2. Trạng thái tổng quan
 
-> Cập nhật phần này sau mỗi phiên làm việc hoặc khi có thay đổi đáng kể.
-
 | Hạng mục | Trạng thái | Ghi chú |
 |---|---|---|
-| Phân tích yêu cầu | Chưa cập nhật | |
-| Thiết kế kiến trúc hệ thống | Chưa cập nhật | |
-| Android – giao diện và chức năng | Chưa cập nhật | |
-| Backend – FastAPI | Chưa cập nhật | |
-| Firebase – Authentication | Chưa cập nhật | |
-| Firebase – Firestore | Chưa cập nhật | |
-| Firebase – Storage | Chưa cập nhật | |
-| AI/RAG | Chưa cập nhật | |
-| Kiểm thử và hoàn thiện | Chưa cập nhật | |
-| Báo cáo và tài liệu | Chưa cập nhật | |
+| Phân tích yêu cầu | Chưa cập nhật | Các chức năng đã được phác thảo, cần chốt đặc tả |
+| Thiết kế kiến trúc hệ thống | Đang thực hiện | Đã thống nhất Android – FastAPI – Firebase; cần hoàn thiện tài liệu |
+| Android – giao diện và chức năng | Chưa bắt đầu | Chưa có mã nguồn Android trong repository |
+| Backend – FastAPI | Đang thực hiện | Đã tạo skeleton và health endpoint; chưa chạy kiểm thử thực tế |
+| Firebase – Authentication | Chưa bắt đầu | Chưa cấu hình Firebase project/service account |
+| Firebase – Firestore | Chưa bắt đầu | Đã có mô hình dữ liệu dự kiến, chưa triển khai |
+| Firebase – Storage | Chưa bắt đầu | Chưa cấu hình bucket và luồng upload |
+| AI/RAG | Chưa bắt đầu | Chưa tích hợp Gemini và ChromaDB |
+| Kiểm thử và hoàn thiện | Chưa bắt đầu | Chưa có kiểm thử |
+| Báo cáo và tài liệu | Đang thực hiện | Có tài liệu theo dõi tiến độ; cần bổ sung đặc tả và thiết kế |
 
 **Quy ước trạng thái:** Chưa bắt đầu · Đang thực hiện · Hoàn thành · Đang gặp vấn đề · Tạm hoãn
 
@@ -38,6 +36,7 @@ Ghi mới nhất lên đầu bảng. Mỗi bản ghi nên nêu rõ việc đã l
 
 | Ngày | Hạng mục | Công việc đã thực hiện | Kết quả / commit / bằng chứng | Vấn đề còn tồn tại | Việc tiếp theo |
 |---|---|---|---|---|---|
+| 2026-12-03 | Backend – khởi tạo | Tạo cấu trúc FastAPI, cấu hình môi trường, CORS, root endpoint, health endpoint, requirements và hướng dẫn chạy | Commit [a8d7e80](https://github.com/Minhphat2005/doantotnghiep/commit/a8d7e807ff18a4bc616d8b6ea304bcf3cb18614c); đã xác minh các tệp xuất hiện trên nhánh main | Chưa cài dependencies hoặc chạy server; Firebase/Gemini chưa cấu hình | Người dùng chạy thử backend local; sau đó bổ sung Firebase Admin và xác minh Firebase ID Token |
 | 2026-12-03 | Khởi tạo theo dõi | Tạo tài liệu theo dõi tiến độ trong repository | Có file docs/TIEN_DO.md | Chưa cập nhật tiến độ triển khai thực tế | Ghi lại công việc đã hoàn thành và kế hoạch gần nhất |
 
 ## 4. Mẫu cập nhật cho mỗi phiên làm việc
@@ -49,9 +48,9 @@ Sao chép mẫu dưới đây và thêm một mục mới vào đầu phần **N
 - **Hạng mục:**
 - **Mục tiêu phiên làm việc:**
 - **Công việc đã thực hiện:**
-  - 
+  -
 - **Kết quả đạt được:**
-  - 
+  -
 - **Commit / Pull Request / đường dẫn liên quan:**
 - **Vấn đề hoặc lỗi gặp phải:**
 - **Cách xử lý / hướng giải quyết:**
@@ -61,6 +60,7 @@ Sao chép mẫu dưới đây và thêm một mục mới vào đầu phần **N
 
 - [ ] Hoàn thiện và xác nhận yêu cầu chức năng
 - [ ] Chốt kiến trúc và luồng dữ liệu Android – FastAPI – Firebase
+- [ ] Chạy thử skeleton FastAPI và xác minh health endpoint
 - [ ] Thiết lập Firebase Authentication
 - [ ] Thiết kế cấu trúc Cloud Firestore
 - [ ] Thiết lập Firebase Storage cho tài liệu
