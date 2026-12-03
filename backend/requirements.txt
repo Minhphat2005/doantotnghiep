@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+firebase-admin
+google-genai
+python-multipart
+pypdf
+python-docx
+chromadb
